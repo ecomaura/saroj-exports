@@ -1,4 +1,4 @@
-/* v1.4.0 */
+/* v1.5.0 */
 // WhatsApp number: country code + number, digits only (no + or spaces). REPLACE THIS.
 var WHATSAPP_NUMBER = "919999999999";
 function waLink(t){return "https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(t);}
@@ -11,3 +11,5 @@ var f=document.getElementById("cf");
 if(f)f.addEventListener("submit",function(e){e.preventDefault();var d=new FormData(f);
   var m="New enquiry - Saroj Exports\nName: "+d.get("name")+"\nCompany: "+d.get("company")+"\nCountry: "+d.get("country")+"\nEmail: "+d.get("email")+"\nInterested in: "+d.get("interest")+"\nMessage: "+d.get("message");
   window.open(waLink(m),"_blank","noopener");});
+
+document.querySelectorAll("[data-tel]").forEach(function(a){a.href="tel:+"+WHATSAPP_NUMBER;});
