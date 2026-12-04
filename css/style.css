@@ -1,4 +1,4 @@
-/* v1.2.0 */
+/* v1.3.0 */
 :root{--mar:#6B1428;--mar2:#8A2036;--gold:#B8893B;--gl:#E0B769;--cream:#FAF6F0;--ink:#2a1a1a;--r:14px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font:400 16px/1.65 Jost,system-ui,sans-serif;color:var(--ink);background:#fff}
@@ -77,3 +77,11 @@ details{border-bottom:1px solid #e3cf9f;padding:14px 0}summary{cursor:pointer;fo
 .pc .pimg{border-radius:0;aspect-ratio:4/5}
 .split .pimg{height:100%;min-height:260px;aspect-ratio:auto}
 .hero-img{max-height:520px;border:2px solid var(--gl)}
+
+.ic{width:40px;height:40px;color:var(--gold);flex:none}
+.feats>div{display:flex;align-items:center;gap:14px}.feats p{margin:0}
+.tiles.ideal{grid-template-columns:repeat(6,1fr);gap:12px}
+.tiles.ideal .tile{text-align:center;padding:20px 10px;background:var(--cream);border-color:transparent}
+.tiles.ideal .ic{margin:0 auto 10px}.tiles.ideal h3{font-size:1.1rem;margin-bottom:.2em}.tiles.ideal p{font-size:.85rem}
+@media(max-width:900px){.tiles.ideal{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.tiles.ideal{grid-template-columns:repeat(2,1fr)}}
