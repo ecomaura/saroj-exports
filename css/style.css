@@ -1,4 +1,4 @@
-/* v1.0.0 */
+/* v1.1.0 */
 :root{--mar:#6B1428;--mar2:#8A2036;--gold:#B8893B;--gl:#E0B769;--cream:#FAF6F0;--ink:#2a1a1a;--r:14px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font:400 16px/1.65 Jost,system-ui,sans-serif;color:var(--ink);background:#fff}
@@ -72,3 +72,8 @@ details{border-bottom:1px solid #e3cf9f;padding:14px 0}summary{cursor:pointer;fo
 .tiles,.tiles.three,.grid3,.pl .grid3{grid-template-columns:1fr 1fr}.grid4{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.feats,.tiles,.tiles.three,.tiles.four,.grid3,.grid4,.pl .grid3,.steps,.ft-in{grid-template-columns:1fr}.sec{padding:48px 0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.pimg{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--r)}
+.pc .pimg{border-radius:0;aspect-ratio:4/5}
+.split .pimg{height:100%;min-height:260px;aspect-ratio:auto}
+.hero-img{max-height:520px;border:2px solid var(--gl)}
