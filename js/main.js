@@ -1,4 +1,4 @@
-/* v1.3.0 */
+/* v1.4.0 */
 // WhatsApp number: country code + number, digits only (no + or spaces). REPLACE THIS.
 var WHATSAPP_NUMBER = "919999999999";
 function waLink(t){return "https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(t);}
